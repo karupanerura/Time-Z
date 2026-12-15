@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Time-Z/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Time-Z/actions)
 # NAME
 
 Time::Zone - It's new $module
